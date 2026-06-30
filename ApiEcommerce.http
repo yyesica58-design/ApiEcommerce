@@ -1,0 +1,6 @@
+@ApiEcommerce_HostAddress = http://localhost:5109
+
+GET {{ApiEcommerce_HostAddress}}/api/v1/Categories
+Accept: application/json
+
+###
